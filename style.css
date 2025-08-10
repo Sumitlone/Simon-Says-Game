@@ -33,3 +33,15 @@ body {
 .flash {
     background-color: white !important;
 }
+
+ul {
+    width: 50%;
+    margin: 0 auto;
+}
+
+li {
+    background-color: #00f5d4;
+    margin: 5px;
+    border-radius: 5px;
+    height: 1.5rem;
+}

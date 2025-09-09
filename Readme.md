@@ -6,7 +6,7 @@ A browser-based version of the classic **Simon Says** memory game, built using H
 
 ##  Overview
 
-In this game, players observe an increasing sequence of colored lights and sounds, and must repeat it correctly. With each round, the sequence grows longer—testing memory, focus, and reaction.
+In this game, players observe an increasing sequence of colored lights, and must repeat it correctly. With each round, the sequence grows longer—testing memory, focus, and reaction.
 
 ---
 
@@ -38,4 +38,5 @@ In this game, players observe an increasing sequence of colored lights and sound
 7. **Restart & Beat Your Score** – Start again and try to beat your previous best streak.  
 
 💡 **Tip:** Focus and remember the order—don’t rush your clicks!
+
 
